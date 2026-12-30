@@ -145,11 +145,12 @@
 /// going to be used. Consider using this structs as options instead of default
 /// cc_mqtt311::options::DefaultOptions.
 ///
+
 /// Also there is @ref cc_mqtt311::options::BareMetalDefaultOptions
 /// (defined in @b cc_mqtt311/options/BareMetalDefaultOptions.h file) which can help in defining
 /// options for bare-metal applications. It exclude all usage of dynamic memory allocation.
 ///
-/// In case non-custom &lt;id&gt; layer has been used in schema (files), custom,
+/// In case non-custom &lt;id&gt; frame layer has been used in schema (files), custom,
 /// application-specific allocation options to it may include
 /// @b comms::option::app::InPlaceAllocation and/or @b comms::option::app::SupportGenericMessage.
 /// Please see the documentation of the @b COMMS library itself for more details.
@@ -165,10 +166,10 @@
 ///
 /// Also note that the specified extension options are implemented as the following template classes
 /// which receive other options as their base class and apply relevant changes on top.
-/// @li @ref cc_mqtt311::options::ClientDefaultOptionsT
-/// @li @ref cc_mqtt311::options::ServerDefaultOptionsT
 /// @li @ref cc_mqtt311::options::BareMetalDefaultOptionsT
 /// @li @ref cc_mqtt311::options::DataViewDefaultOptionsT
+/// @li @ref cc_mqtt311::options::ClientDefaultOptionsT
+/// @li @ref cc_mqtt311::options::ServerDefaultOptionsT
 ///
 /// As the result it is possible to combine them. For example:
 /// @code
